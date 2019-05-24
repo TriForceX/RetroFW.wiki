@@ -2,7 +2,7 @@ This is how to install the custom firmware **RetroFW** on **LDK**:
 
 ## 1) Prepare your SD card
 
-Before start we recommend you to extract every additional external disk on your pc. Next format the sd card with _SD card formatter_ [(download here)](https://www.sdcard.org/downloads/formatter). When launch the program it may appear the 3 partitions related with the sd card, just left selected the first one that appears and just choose **quick format** and click on **Format** button. _(Volume label is not required)_
+Before start we recommend you to extract every additional external disk on your pc. Next download _SD card formatter_[(here)](https://www.sdcard.org/downloads/formatter) to formar your SD card. When launch the program it may appear the 3 partitions related with the sd card, just left selected the first one that appears and just choose **quick format** and click on **Format** button. _(Volume label is not required)_
 
 ## 2) Install RetroFW
 You need first download the lastest firmware _(.zip package)_ [(here)](https://github.com/retrofw/firmware/releases/download/1.2/RetroFW_v1.2.zip). Next extract these contents in any folder _(like the downloads folder)_ and open it. Inside open the file **RetroGame_X.bat** _(where **X** is your console version). It will open and close instantly, just few lines appears, don't worry.
