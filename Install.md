@@ -11,3 +11,5 @@ You need first download the lastest firmware _(.zip package)_ [(here)](https://g
 Finally you need to write the software in the SD, you can download **Win32DiskImager** [here](https://sourceforge.net/projects/win32diskimager). Next open the program and search/select the **RetroFW.img** image file _(remember to select the SD card device letter too and press write)_.
 
 Thats it, the first boot on **LDK** will take more time due is expanding the SD memory _(it will says current size 632 mb)_, next after reboot it will show the real size and it will be ready to use.
+
+Now you can download emulators and apps [here](https://github.com/retrofw/firmware#Resources)
