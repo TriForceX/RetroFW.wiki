@@ -4,6 +4,6 @@
 * [[Bug Reporting]]
 
 **Homebrews and Emulators**
-* [[GameBoy]]
+* GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
