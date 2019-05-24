@@ -1,7 +1,7 @@
 **RetroFW**
 * [[Home]]
 * [[Install Firmware]]
-* [[Install Emulators & Apps]]
+* [[Install Emulators and Apps]]
 * [[Bug Reporting]]
 
 **Emulators**
