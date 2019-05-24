@@ -7,4 +7,3 @@
 * [[GameBoy]]
   * [[GamBatte]]
   * [[OhBoy]]
-  * [[GPSP]]
