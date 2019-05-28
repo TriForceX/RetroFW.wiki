@@ -14,7 +14,7 @@ Thank you SO much to the developers of PSX4All, RetroFW, the LDK Game, and every
 **Disclaimer Please Read:**
 > All of these results are subjective. What is acceptable performance to one person may not be to someone else. Please do not throw a fit because a game you think plays well is listed lower than you'd like or vis versa. I am a picky person and tried to be a discerning as possible. There are plenty of games in the "Fair" or even "Poor" category you may still enjoy playing and that's ok for you. Also, the majority of these were tested for only an hour or two and may have issues later in the game. If you discover issues you think I should be aware of, feel free to tag me on Discord or Twitter.<br><br>Obviously not every game is covered here, but this was a lot of work! If you have a game you have tested and would like added, I will be creating a community list below mine. Tag me on Twitter/Discord and I will add your results.<br><br>With all that said, enjoy the list and PS1's incredible library of weird and wonderful games!
 
-**Complete Game List:
+**Game List**
 
 Any arcade ports that run in Final Burn Alpha have been excluded, but I assume they perform perfectly as most 2D games do.
 
