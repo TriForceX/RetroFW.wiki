@@ -2,9 +2,13 @@
 * [[Home]]
 * [[Install Firmware]]
 * [[Install Emulators and Apps]]
-* [[Bug Reporting]]
+* [Bug Reporting](https://github.com/retrofw/firmware/issues)
 
 **Emulators**
+* Arcade
+  * [[FBA A320]]
+  * [[FBA GCW0]]
+  * [[MAME]]
 * GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
